@@ -1,0 +1,7 @@
+apiVersion: v2
+name: friend
+description: A Helm chart for Friend memorial Flask application
+type: application
+version: 1.0.0
+appVersion: "1.0.0"
+
